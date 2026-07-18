@@ -1,0 +1,11 @@
+.DS_Store
+Desktop.ini
+Thumbs.db
+
+*.bak
+*.swp
+*.tmp
+
+.idea/
+.vscode/
+
