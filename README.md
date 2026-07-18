@@ -43,7 +43,7 @@ Every gesture stays close to that silhouette: small movements, clear emotion, no
 
 <div align="center">
 
-[View the complete motion study](previews/all_states.mp4)
+[View the complete state study](previews/all_states_contact_sheet.png)
 
 </div>
 
@@ -70,4 +70,3 @@ If Lumi earns a place beside your code, leave a star so more Codex users can fin
 [Release integrity](SHA256SUMS) · [Validation record](validation/validation.json)
 
 </div>
-

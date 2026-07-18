@@ -43,7 +43,7 @@
 
 <div align="center">
 
-[观看完整动态研究](previews/all_states.mp4)
+[查看完整状态研究](previews/all_states_contact_sheet.png)
 
 </div>
 
@@ -70,4 +70,3 @@ Lumi 不是任何现有角色的再诠释。“受 NIKKE 启发”仅用于描�
 [发布完整性](SHA256SUMS) · [验证记录](validation/validation.json)
 
 </div>
-
